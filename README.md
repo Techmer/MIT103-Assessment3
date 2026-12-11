@@ -69,6 +69,9 @@ Synthetic sample transactions CSV
 Data Storage
 
 The application uses a separate working CSV file named my_transactions.csv. The original sample CSV is preserved.
+## Category Totals Enhancement
+
+The application uses a Python dictionary to calculate and group transaction amounts by category. This makes it easier to summarise income and expenses without repeatedly searching through the transaction list.
 
 Disclaimer
 
